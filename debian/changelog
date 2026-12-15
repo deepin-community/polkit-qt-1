@@ -1,3 +1,9 @@
+polkit-qt-1 (0.200.0-4deepin4) unstable; urgency=medium
+
+  * Bump version to 0.200.0-4deepin4
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:33:55 +0800
+
 polkit-qt-1 (0.200.0-4deepin3) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
